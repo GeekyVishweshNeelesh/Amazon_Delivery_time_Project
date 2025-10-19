@@ -43,9 +43,10 @@ This project focuses on predicting **delivery time** based on real-world operati
 | Order_ID | Unique identifier for each order |
 | Agent_Age | Age of the delivery agent |
 | Agent_Rating | Average customer rating of the agent |
-| Store_Latitude / Longitude | Store coordinates |
-| Drop_Latitude / Longitude | Delivery destination coordinates |
-| Order_Date / Order_Time / Pickup_Time | Time-related variables |
+| Store_Latitude / Longitude | Geographic location of the store. |
+| Drop_Latitude / Longitude | Geographic location of the delivery address |
+| Order_Date / Order_Time | Date and Time when the order was placed |
+| Pickup_Time | Time when the delivery agent picked the order. | 
 | Weather | Weather condition (Clear, Rainy, Foggy, etc.) |
 | Traffic | Traffic condition (Low, Medium, High, Jam) |
 | Vehicle | Type of vehicle used |
@@ -59,21 +60,6 @@ This project focuses on predicting **delivery time** based on real-world operati
 - **Statistical Testing:** ANOVA, Levene’s Test, Kruskal–Wallis, Pearson/Spearman Correlation  
 - **Machine Learning Models:** Linear Regression, Random Forest, Gradient Boosting  
 - **Visualization:** Matplotlib, Seaborn  
-
-## ⚙️ Installation & Setup
-1. Clone this repository  
-   ```bash
-   git clone https://github.com/<your-username>/delivery-time-prediction.git
-   cd delivery-time-prediction
-
-2. Install Dependencies
-   ```bash
-   pip install -r requrirements.txt
-
-3. Run the Jupyter notebook
-   ``` bash
-   jupyter notebook Delivery_time_Prediction.ipynb
-
 
 
 ## 📈 Results & Insights
@@ -110,24 +96,15 @@ This project focuses on predicting **delivery time** based on real-world operati
 
 ## 📊 Visualizations
 
-Correlation Heatmap
+- Correlation Heatmap
 
-Pair Plot of Numerical Features
+- Pair Plot of Numerical Features
 
-Strip Plot (Weather vs Delivery Time)
+- Strip Plot (Weather vs Delivery Time)
 
-Line Plot (Traffic vs Delivery Time)
+- Line Plot (Traffic vs Delivery Time)
 
-Box Plot (Before and After Outlier Treatment)
+- Box Plot (Before and After Outlier Treatment)
 
-## 🧰 Future Improvements
-
-Apply Hyperparameter Tuning for Gradient Boosting using GridSearchCV.
-
-Add Deep Learning models for non-linear, high-dimensional data.
-
-Integrate real-time API data for live traffic and weather feeds.
-
-Deploy as a Streamlit web app for interactive predictions.
    
    
