@@ -76,6 +76,28 @@ This project focuses on predicting **delivery time** based on real-world operati
 
 
 
+## 🧮 Model Summary
+
+| **Model Name**              | **Purpose**                    | **Algorithm Type** | **Key Advantages** |
+|-----------------------------|--------------------------------|--------------------|--------------------|
+| **Linear Regression**       | Baseline model for comparison  | Statistical Model  | Simple, interpretable, good for linear relationships |
+| **Random Forest Regressor** | Main predictive model          | Ensemble (Bagging) | Handles non-linearity, robust to overfitting, provides feature importance |
+| **Gradient Boosting Regressor** | Advanced model for performance improvement | Ensemble (Boosting) | Sequentially reduces errors, improves accuracy, handles complex patterns |
+
+---
+
+## 🧪 Statistical Hypothesis Tests
+
+| **Test Performed** | **Research Objective** | **Statistical Method Used** | **Result / Interpretation** |
+|---------------------|------------------------|------------------------------|------------------------------|
+| **Traffic vs Delivery Time** | To test if delivery time differs under various traffic levels | One-Way ANOVA | p < 0.05 → Significant difference in mean delivery times across traffic conditions |
+| **Weather vs Delivery Time** | To test if weather conditions affect delivery duration | One-Way ANOVA | p < 0.05 → Weather significantly impacts delivery time |
+| **Agent Rating vs Delivery Time** | To check if agent rating correlates with delivery time | Pearson & Spearman Correlation | Weak negative correlation → Higher-rated agents deliver faster |
+
+
+
+
+
 ## 🧮 Key Features After Selection
 
 - Agent_Rating
